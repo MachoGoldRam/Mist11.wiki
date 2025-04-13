@@ -1,0 +1,9 @@
+> {
+> "monitor": 1,
+> "monitorInterfaceName": "",
+> "horizontalPlacement": "center",
+> "horizontalDistanceFromScreenEdge": 0,
+> "verticalPlacement": "top",
+> "verticalDistanceFromScreenEdge": 0
+> }
+
