@@ -1,5 +1,5 @@
-{
-  "notificationIconWidth": 24,
-  "overflowIconWidth": 32,
-  "overflowIconsPerRow": 5
-}
+> {
+>   "notificationIconWidth": 24,
+>   "overflowIconWidth": 32,
+>   "overflowIconsPerRow": 5
+> }
