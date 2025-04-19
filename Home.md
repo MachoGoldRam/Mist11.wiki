@@ -1,2 +1,3 @@
 Welcome to the Mist11 wiki!
-Here's a description for each configuration entry.
+There's ✨**nothing**✨ here, and there will never be.
+Looking for configuration explanations? Look into `[this repository]/configuration`.
